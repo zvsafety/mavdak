@@ -1,0 +1,2 @@
+{ "name": "מבדק בטיחות", "short_name": "מבדק", "start_url": "./index.html", "display": "standalone", "dir": "rtl", "lang": "he", "background_color": "#f6f4ef", "theme_color": "#0b5d6b",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
